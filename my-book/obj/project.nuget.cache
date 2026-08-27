@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "9S9LKzdlPAA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\SomidiSamatha\\source\\repos\\my-book\\my-book\\my-books.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SomidiSamatha\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.11\\microsoft.aspnetcore.openapi.10.0.11.nupkg.sha512",
+    "C:\\Users\\SomidiSamatha\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512"
+  ],
+  "logs": []
+}
